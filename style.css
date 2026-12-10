@@ -1,0 +1,64 @@
+/* IDEA 森を追い出されたクマ。ページの下はぜんぶ、そのクマのおなか
+   COLOUR 森の深緑・クマの若草・焦げ茶・ほっぺの桃 / TYPE Zen Maru Gothic */
+@font-face{font-family:Maru;src:url(fonts/maru-black.woff) format("woff");font-weight:900;font-display:swap}
+@font-face{font-family:Maru;src:url(fonts/maru-bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Maru;src:url(fonts/maru-medium.woff) format("woff");font-weight:500;font-display:swap}
+:root{color-scheme:light;--wood:#1f4b3d;--bear:#c6ec9f;--ink:#3f2b1d;--cream:#fff8e6;--pink:#ee9c8b}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wood);color:var(--ink);font:500 16px/1.75 Maru,"Hiragino Maru Gothic ProN",sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid #b0442f;outline-offset:3px;border-radius:8px}
+.hero{position:relative;overflow:hidden;height:470px;background:linear-gradient(#3d8266,#2c6650 46%,#1f4b3d)}
+.forest{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:relative;max-width:1120px;margin:auto;padding:44px 24px 0;color:var(--cream)}
+h1{margin:0;font-size:clamp(40px,6vw,64px);font-weight:900;line-height:1.15;letter-spacing:.01em;font-feature-settings:"palt"}
+.hero p{margin:10px 0 0;font-size:18px;font-weight:700;line-height:1.7}
+.bear{position:absolute;bottom:-1px;left:50%;width:560px;margin-left:-100px;overflow:visible}
+.sign{position:absolute;width:150px;bottom:96px;left:calc(50% - 400px)}
+.eyes{transform-origin:512px 452px;transform-box:view-box;animation:blink 5s infinite}
+@keyframes blink{0%,95%,100%{transform:none}97.5%{transform:scaleY(.1)}}
+@media(prefers-reduced-motion:reduce){.eyes{animation:none}}
+main{background:var(--bear);border-radius:0 0 50% 50%/0 0 130px 130px;padding:34px 24px 150px}
+section{max-width:1120px;margin:auto}
+h2,h3{font-feature-settings:"palt"}
+h2{margin:0;font-size:28px;font-weight:900;line-height:1.3}
+h2+p{margin:4px 0 20px}
+.games{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
+.g{grid-column:span 2;display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden}
+.g:nth-child(-n+2){grid-column:span 3}
+.g>a{display:block;text-decoration:none;flex:1}
+.g img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#e7f6d6}
+h3{margin:16px 20px 0;font-size:21px;font-weight:900;line-height:1.35;text-wrap:balance}
+.g a p{margin:6px 20px 0}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 20px 20px}
+.b{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:900;text-decoration:none;background:var(--ink);color:var(--cream);border:2px solid var(--ink);transition:background .15s,color .15s}
+.b.o{background:none;color:var(--ink);padding:0 18px;font-weight:700}
+.b:hover{background:#b0442f;border-color:#b0442f;color:#fff}
+small{display:block;flex-basis:100%;font-size:13px;line-height:1.5;color:#6a5646}
+.ios{margin-top:52px}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:16px}
+.apps a{display:flex;gap:16px;align-items:center;background:#fff;border-radius:22px;padding:18px 20px;text-decoration:none}
+.apps img{width:88px;height:88px;border-radius:20px;flex:none}
+.apps h3{margin:0}.apps p{margin:2px 0 0;line-height:1.6}
+footer{position:relative;color:var(--cream);padding:0 24px 48px}
+.feet{display:block;width:min(560px,86vw);margin:-74px auto 26px;position:relative}
+.foot{max-width:680px;margin:auto}
+.foot h2{font-size:24px}
+.foot p{margin:8px 0 0}
+.foot ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot li a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.b.x{margin-top:18px;background:var(--bear);color:var(--ink);border-color:var(--bear)}
+@media(max-width:860px){.g,.g:nth-child(-n+2){grid-column:span 3}}
+@media(max-width:700px){
+.hero{height:432px}
+.hero div{padding:26px 20px 0}
+.hero p{font-size:16px}
+.bear{left:50%;width:min(100vw,460px);margin-left:calc(min(100vw,460px)/-2)}
+.sign{width:108px;right:14px;left:auto;bottom:auto;top:146px}
+main{padding:26px 16px 120px;border-radius:0 0 50% 50%/0 0 70px 70px}
+h2{font-size:25px}
+.games,.apps{grid-template-columns:minmax(0,1fr);gap:18px}
+.g,.g:nth-child(-n+2){grid-column:auto}
+.feet{margin-top:-58px}}
+.doc section{max-width:680px}.doc h3{margin:28px 0 0}.doc p{margin:6px 0 0}
